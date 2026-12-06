@@ -6,6 +6,6 @@ pip install -r requirements.txt
 python3 Retrolens.py   # Mac/Linux
 python Retrolens.py    # Windows
 ```
-manual tracking pyt
+manual tracking py
 
 
